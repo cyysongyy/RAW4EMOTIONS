@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>黃色 - 焦慮 - 情緒顏色遊戲</title>
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      // 焦慮題目判定：正確選項為去散步/運動
+      function checkAnswer(event) {
+        event.preventDefault();
+        const selected = document.querySelector('input[name="option"]:checked');
+        if (!selected) {
+          alert('請選擇一個選項');
+          return;
+        }
+        if (selected.value === 'correct') {
+          window.location.href = 'success.html';
+        } else {
+          window.location.href = 'failure.html';
+        }
+      }
+    </script>
+  </head>
+  <!--
+    黃色（焦慮）題目頁：選擇適當的情緒應對方式。
+  -->
+  <body class="bg-yellow">
+    <div class="page">
+      <h2>黃色 – 焦慮</h2>
+      <p>請從以下四個選項中選出你覺得最適合的應對方式：</p>
+      <form onsubmit="checkAnswer(event)">
+        <button class="submit-btn" type="submit">交卷</button>
+      <label>
+          <input type="radio" name="option" value="correct" /> 去散步/運動
+        </label>
+<label>
+          <input type="radio" name="option" value="wrong" /> 躲起來哭泣
+        </label>
+<label>
+          <input type="radio" name="option" value="wrong" /> 大聲尖叫
+        </label>
+</form>
+      <a class="button" href="choose.html">返回主畫面</a>
+    </div>
+  </body>
+</html>

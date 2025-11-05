@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>選擇顏色 - 情緒顏色遊戲</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <!--
+    顏色選擇頁：呈現四張顏色卡片，每張卡片連結至對應的問題頁面。
+    玩家完成題目後會返回到此頁面繼續選擇其他顏色。
+  -->
+  <!-- Set a light grey background here instead of nearly white.  This avoids
+       using pure white anywhere on the page so that white icons or text
+       remain visible against the backdrop. -->
+  <body style="background-color:#f0f0f0; color:#2c3e50;">
+    <div class="page">
+      <h2>選擇顏色開始遊戲</h2>
+      <div class="cards">
+        <a class="card red" href="red.html">
+          <img src="images/image1.png" alt="生氣表情" />
+          <span>紅色</span>
+        </a>
+        <a class="card yellow" href="yellow.html">
+          <img src="images/image2.png" alt="焦慮表情" />
+          <span>黃色</span>
+        </a>
+        <a class="card green" href="green.html">
+          <img src="images/image3.png" alt="快樂表情" />
+          <span>綠色</span>
+        </a>
+        <a class="card blue" href="blue.html">
+          <img src="images/image4.png" alt="難過表情" />
+          <span>藍色</span>
+        </a>
+      </div>
+      <p style="margin-top:1.5em; color:#7f8c8d;">
+        點擊顏色卡片選擇情緒並回答對應的應對方式<br />完成後會返回此頁面
+      </p>
+      <a class="button" href="instructions.html">返回上一頁</a>
+    </div>
+  </body>
+</html>

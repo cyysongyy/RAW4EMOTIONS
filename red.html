@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>紅色 - 生氣 - 情緒顏色遊戲</title>
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      // 驗證生氣頁面的答案，僅當玩家選擇"深呼吸"時視為正確
+      function checkAnswer(event) {
+        event.preventDefault();
+        const selected = document.querySelector('input[name="option"]:checked');
+        if (!selected) {
+          alert('請選擇一個選項');
+          return;
+        }
+        if (selected.value === 'correct') {
+          window.location.href = 'success.html';
+        } else {
+          window.location.href = 'failure.html';
+        }
+      }
+    </script>
+  </head>
+  <!--
+    紅色（生氣）題目頁：選擇適當的情緒應對方式。
+    背景使用紅色漸層圖，與 PPT 主題保持一致。
+  -->
+  <body class="bg-red">
+    <div class="page">
+      <h2>紅色 – 生氣</h2>
+      <p>請從以下四個選項中選出你覺得最適合的應對方式：</p>
+      <form onsubmit="checkAnswer(event)">
+        <button class="submit-btn" type="submit">交卷</button>
+      <label>
+          <input type="radio" name="option" value="correct" /> 深呼吸
+        </label>
+<label>
+          <input type="radio" name="option" value="wrong" /> 去罵人
+        </label>
+<label>
+          <input type="radio" name="option" value="wrong" /> 坐在角落生悶氣
+        </label>
+</form>
+      <a class="button" href="choose.html">返回主畫面</a>
+    </div>
+  </body>
+</html>

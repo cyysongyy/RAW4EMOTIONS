@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>綠色 - 快樂 - 情緒顏色遊戲</title>
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      // 快樂題目判定：正確選項為與人分享喜悅/做善事
+      function checkAnswer(event) {
+        event.preventDefault();
+        const selected = document.querySelector('input[name="option"]:checked');
+        if (!selected) {
+          alert('請選擇一個選項');
+          return;
+        }
+        if (selected.value === 'correct') {
+          window.location.href = 'success.html';
+        } else {
+          window.location.href = 'failure.html';
+        }
+      }
+    </script>
+  </head>
+  <!--
+    綠色（快樂）題目頁：選擇適當的情緒應對方式。
+  -->
+  <body class="bg-green">
+    <div class="page">
+      <h2>綠色 – 快樂</h2>
+      <p>請從以下四個選項中選出你覺得最適合的應對方式：</p>
+      <form onsubmit="checkAnswer(event)">
+        <button class="submit-btn" type="submit">交卷</button>
+      <label>
+          <input type="radio" name="option" value="correct" /> 與人分享喜悅/做善事
+        </label>
+<label>
+          <input type="radio" name="option" value="wrong" /> 批評他人
+        </label>
+<label>
+          <input type="radio" name="option" value="wrong" /> 不理睬任何人
+        </label>
+</form>
+      <a class="button" href="choose.html">返回主畫面</a>
+    </div>
+  </body>
+</html>
